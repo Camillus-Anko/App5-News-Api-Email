@@ -1,14 +1,14 @@
 import smtplib, ssl
-
+import os
 
 def send_email(message):
     host = "smtp.gmail.com"
     port = 465
 
-    username = "app8flask@gmail.com"
-    password = "YOUR_GMAIL_APP_PASSWORD"
+    username = "ankocamillus@gmail.com"
+    password = os.getenv("PASSWORD")
 
-    receiver = "app8flask@gmail.com"
+    receiver = "ankocamillus@gmail.com"
     context = ssl.create_default_context()
 
     with smtplib.SMTP_SSL(host, port, context=context) as server:
